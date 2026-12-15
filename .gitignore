@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+# растровые тайлы OSM: пересоздаются скриптом citymap.py
+book/build/data/tiles/
+agent-prompt-*.md
+work/
