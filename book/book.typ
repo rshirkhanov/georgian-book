@@ -11,6 +11,8 @@
   #text(size: 15pt)[Грузинский по дороге в Тбилиси]
   #v(0.2cm)
   #text(size: 10pt, fill: grey)[Книга для чтения и понимания · зима 2026]
+  #v(0.6cm)
+  #text(size: 7.5pt, fill: grey)[Лицензия: #link("https://creativecommons.org/licenses/by-sa/4.0/deed.ru")[CC BY-SA 4.0] · исходники: github.com/rshirkhanov/georgian-book]
 ]
 #pagebreak()
 
